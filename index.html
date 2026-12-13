@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pip, a Windows assistant that does the work</title>
+    <meta name="description" content="Ask out loud. Pip opens apps, works in your files, browses the web and tells you how it went. It runs on your own AI key and asks before anything risky." />
+    <meta name="author" content="Azaan Nabi Khan" />
+    <meta property="og:title" content="Pip, a Windows assistant that does the work" />
+    <meta property="og:description" content="Ask out loud. Pip does it on your PC, and asks before anything risky." />
+    <meta property="og:image" content="images/film.webp" />
+    <meta name="theme-color" content="#f0542b" />
+    <link rel="icon" href="images/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+
+    <header class="island">
+      <a class="island-name" href="#top">
+        <img src="images/icon.png" width="28" height="28" alt="" />
+        Pip
+      </a>
+      <nav aria-label="Page">
+        <a href="#film">Film</a>
+        <a href="#work">Work</a>
+        <a href="#voice">Voices</a>
+        <a href="#safety">Safety</a>
+      </nav>
+      <a class="island-get" href="https://github.com/Auzek2002/pip/releases/latest/download/Pip-Setup.exe">Download</a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <h1>Ask out loud.</h1>
+        <div class="pip" id="hero-pip">
+          <canvas aria-hidden="true"></canvas>
+          <svg class="flat" viewBox="-20 0 140 110" aria-hidden="true">
+              <path fill="#c93510" d="M50 5C82 5 95 19 95 50S82 95 50 95 5 81 5 50 18 5 50 5Z" />
+              <g fill="#1b1c1f"><ellipse cx="36" cy="45" rx="5.5" ry="9" /><ellipse cx="64" cy="45" rx="5.5" ry="9" /></g>
+              <path fill="none" stroke="#1b1c1f" stroke-width="4.5" stroke-linecap="round" d="M41 64Q50 73 59 64" />
+            </svg>
+          <button type="button" data-say="hello" aria-label="Hear Pip say hello"></button>
+          <p class="bubble" id="hello-caption" role="status">Press me. I talk.</p>
+        </div>
+        <div class="hero-foot">
+          <p class="hero-second">Pip does it on your&nbsp;PC.</p>
+          <div class="hero-side">
+            <p>It opens apps, works in your files, browses the web and tells you how it went. On your own AI key.</p>
+            <a class="button" href="https://github.com/Auzek2002/pip/releases/latest/download/Pip-Setup.exe">Download for Windows</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="film" id="film">
+        <div class="wide">
+          <div class="film-frame">
+            <video id="reel" src="film.mp4" poster="images/film.webp" width="1600" height="1000" muted loop playsinline preload="metadata" aria-label="A film of Pip. It makes a poster for a bakery, says it is ready, then asks for permission before deleting four old files."></video>
+          </div>
+          <div class="film-foot">
+            <p>The real app, making a real file. Its replies were scripted for the film, and the quiet parts run faster.</p>
+            <div class="film-buttons">
+              <button class="button light" type="button" id="film-sound">Watch with sound</button>
+              <button class="button dim" type="button" id="film-pause">Pause</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement wide">
+        <p id="statement">Most assistants tell you what to do. Pip opens the app, finds the file, makes the change, and says when it's finished.</p>
+      </section>
+
+      <section class="works" id="work">
+        <div class="wide works-head">
+          <h2>You get the finished thing</h2>
+          <p>Six specialists share one voice. Pip brings in the right one, and hands you a file you can use. Don't like an edit? Press Undo.</p>
+        </div>
+        <ul class="row" id="row" tabindex="0" aria-label="Examples of finished work">
+          <li>
+            <img src="images/work-buns.webp" width="864" height="1080" loading="lazy" alt="A yellow and red poster with three iced cinnamon buns. It reads: Summer buns, 3 for 2, all July, Mill Lane Bakery." />
+            <q>Make a poster for our summer buns, 3 for 2 in July.</q>
+            <span>Creative</span>
+          </li>
+          <li>
+            <img src="images/work-candle.webp" width="864" height="1080" loading="lazy" alt="A dark plum page with a lit candle, titled Three weeks to first light, with a step for each week." />
+            <q>Plan the launch of my new candle.</q>
+            <span>Marketer</span>
+          </li>
+          <li>
+            <img src="images/work-laptops.webp" width="864" height="1080" loading="lazy" alt="A pale blue page titled Get the Slate 16 for editing, with a table comparing three laptops." />
+            <q>Which of these three laptops is best for video editing?</q>
+            <span>Researcher</span>
+          </li>
+          <li>
+            <img src="images/work-flour.webp" width="864" height="1080" loading="lazy" alt="A bright blue page with the figure £3,412 in huge numbers and a table of three kinds of flour." />
+            <q>What did I spend on flour this year?</q>
+            <span>Analyst</span>
+          </li>
+          <li>
+            <img src="images/work-proposal.webp" width="864" height="1080" loading="lazy" alt="A signed one-page proposal titled A garden on the school roof." />
+            <q>Turn my site visit notes into a proposal.</q>
+            <span>Writer</span>
+          </li>
+          <li>
+            <img src="images/work-code.webp" width="864" height="1080" loading="lazy" alt="A dark page titled The total was in pence, showing one line of code replaced and 14 tests passing." />
+            <q>Why does my checkout test fail?</q>
+            <span>Coder</span>
+          </li>
+        </ul>
+        <div class="wide row-foot">
+          <p>Drawn by Pip's own design tool, for made-up businesses.</p>
+          <div>
+            <button type="button" data-slide="-1" aria-label="Previous pieces"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5.500 8 12l6.500 6.500" /></svg></button>
+            <button type="button" data-slide="1" aria-label="More pieces"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 5.500 16 12l-6.500 6.500" /></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="control wide" id="control">
+        <div class="control-words">
+          <h2>It works your mouse until you take it back</h2>
+          <div>
+            <p>Pip clicks, types and scrolls in ordinary Windows apps. An orange frame shows when it's in control. Move the mouse or press Esc, and it stops.</p>
+            <p class="try" id="try">Try it: move your mouse into the picture.</p>
+          </div>
+        </div>
+        <div class="stage" id="stage" role="img" aria-label="An illustration of Pip filling in an order form by itself, with an orange frame around the screen.">
+          <div class="form" aria-hidden="true">
+            <p class="form-title">New order</p>
+            <span class="label">Customer</span>
+            <span class="field" data-field="0"></span>
+            <span class="label">Delivery note</span>
+            <span class="field" data-field="1"></span>
+            <span class="form-save" data-field="2">Save order</span>
+          </div>
+          <div class="pointer" id="pointer" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 2.500 20 11l-7 2.200L9.600 20z" fill="#1b1c1f" stroke="#fff" stroke-width="1.600" stroke-linejoin="round" /></svg>
+            <img src="images/icon.png" width="30" height="30" alt="" />
+          </div>
+          <p class="stage-note" id="stage-note" aria-hidden="true">Pip is using the mouse</p>
+        </div>
+      </section>
+
+      <section class="voice" id="voice">
+        <div class="wide">
+          <div class="voice-head">
+            <h2>It always answers out loud</h2>
+            <p>Type, or hold two keys and talk. Either way Pip speaks, so you can look at something else while it works. The voice runs on your PC and costs nothing to use.</p>
+          </div>
+          <div class="voices" id="voices" role="group" aria-label="Listen to a voice"></div>
+          <canvas class="wave" id="wave" aria-hidden="true"></canvas>
+          <p id="voice-caption" role="status">Pick a name to hear it.</p>
+        </div>
+      </section>
+
+      <section class="key wide" id="key">
+        <h2>Bring your own AI</h2>
+        <ul class="providers" aria-label="Services that work with Pip">
+          <li>Claude</li>
+          <li>OpenAI</li>
+          <li>Gemini</li>
+          <li>DeepSeek</li>
+          <li>Grok</li>
+          <li>Groq</li>
+          <li>Ollama</li>
+        </ul>
+        <div class="key-foot">
+          <p><strong>You pay your AI service directly.</strong> Pip is free and adds nothing on top. Set a daily limit if you like.</p>
+          <p><strong>Your key stays yours.</strong> It is encrypted on your PC and only goes to the service it belongs to.</p>
+          <p><strong>Or keep it all at home.</strong> With Ollama, the AI runs on your PC too. Anything that speaks OpenAI's format also works.</p>
+        </div>
+      </section>
+
+      <section class="safety" id="safety">
+        <div class="wide safety-in">
+          <div class="safety-words">
+            <h2>It asks before anything risky</h2>
+            <p>These rules are built into the app, not left to the AI's judgement. You see exactly what will happen, then you decide.</p>
+            <div class="rules">
+              <div>
+                <h3>Pip asks first</h3>
+                <ul>
+                  <li>Deleting anything</li>
+                  <li>Windows and program files</li>
+                  <li>Files with passwords or keys</li>
+                  <li>Commands that change things</li>
+                  <li>Sending, posting or uploading</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Pip never does it</h3>
+                <ul>
+                  <li>Types your passwords</li>
+                  <li>Enters card details</li>
+                  <li>Confirms a payment</li>
+                  <li>Switches off your security</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="safety-shot">
+            <img src="images/island-approval.webp" width="775" height="708" loading="lazy" alt="Pip asking for permission. It lists the four files it wants to delete, with Allow and Don't allow buttons." />
+          </div>
+        </div>
+      </section>
+
+      <section class="questions wide">
+        <h2>Good to know</h2>
+        <div>
+          <details>
+            <summary>What does it cost?</summary>
+            <p>Pip is free to download. You pay your AI provider for what you use, at their prices. You can set a daily limit in Pip. With Ollama there is nothing to pay.</p>
+          </details>
+          <details>
+            <summary>What leaves my PC?</summary>
+            <p>What you ask, and whatever Pip reads or looks at for that job, goes to the AI provider you chose. That can include pictures of your screen. Your conversations, memory and activity list are kept on your PC. Pip has no server of its own and collects nothing.</p>
+          </details>
+          <details>
+            <summary>Which languages can I speak?</summary>
+            <p>Talking to Pip works in English for now. You can type in any language your AI understands, and the voice sounds best in English.</p>
+          </details>
+          <details>
+            <summary>What else does it download?</summary>
+            <p>The voice is about 260 MB and speech recognition about 80 MB. Pip asks before getting either. After that, both work offline. For websites it uses the Chrome or Edge you already have.</p>
+          </details>
+          <details>
+            <summary>Can it make mistakes?</summary>
+            <p>Yes. AI can misread a page or a picture, so check important facts. Deleted files go to the Recycle Bin, and file changes can be undone for 30 days.</p>
+          </details>
+          <details data-check hidden>
+            <summary>How do I check my download?</summary>
+            <p>Its SHA-256 fingerprint is <code data-hash></code></p>
+          </details>
+        </div>
+      </section>
+
+      <section class="get" id="download">
+        <div class="wide get-in">
+          <div class="get-words">
+            <h2>Put Pip on your desktop</h2>
+            <div class="actions">
+              <a class="button" href="https://github.com/Auzek2002/pip/releases/latest/download/Pip-Setup.exe">Download for Windows</a>
+              <p>Free. Windows 10 and 11, 64-bit.<br /><span data-size></span>Version 0.1.</p>
+            </div>
+          </div>
+          <div class="pip" id="end-pip">
+            <canvas aria-hidden="true"></canvas>
+            <svg class="flat" viewBox="-20 0 140 110" aria-hidden="true">
+              <path fill="#c93510" d="M50 5C82 5 95 19 95 50S82 95 50 95 5 81 5 50 18 5 50 5Z" />
+              <g fill="#1b1c1f"><ellipse cx="36" cy="45" rx="5.5" ry="9" /><ellipse cx="64" cy="45" rx="5.5" ry="9" /></g>
+              <path fill="none" stroke="#1b1c1f" stroke-width="4.5" stroke-linecap="round" d="M41 64Q50 73 59 64" />
+            </svg>
+          </div>
+          <ol>
+            <li><strong>Run the installer.</strong> It takes about a minute and needs no administrator password.</li>
+            <li><strong>Windows may say it protected your PC.</strong> Pip is new and isn't signed yet. If you're happy to go on, choose More info, then Run anyway.</li>
+            <li><strong>Pick a voice and connect your AI.</strong> Pip walks you through both.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wide">
+        <div class="maker">
+          <p>Developed by <strong>Azaan Nabi Khan</strong></p>
+          <div class="links">
+            <a href="https://www.linkedin.com/in/azaan-nabi-khan" target="_blank" rel="noopener author">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5.5" r="2.4" /><path d="M2.9 9.7h4.2V21H2.9ZM9.4 9.7h4v1.6c.6-1.1 2-1.9 3.7-1.9 3.6 0 4.4 2.2 4.4 5.4V21h-4.2v-5.6c0-1.4-.2-2.7-1.8-2.7-1.500 0-1.900 1.200-1.900 2.700V21H9.400Z" /></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Auzek2002" target="_blank" rel="noopener author">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="fine">
+          <p>Pip is an independent app. Claude, OpenAI, Gemini, DeepSeek, Grok, Groq and Ollama belong to their owners, who don't endorse it.</p>
+          <p>The film and pictures show the real app and files it really made. The businesses and figures in them are imaginary, and the replies were written for the pictures.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="voices.js"></script>
+    <script src="pip3d.js"></script>
+    <script src="page.js"></script>
+  </body>
+</html>
